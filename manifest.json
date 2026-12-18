@@ -1,0 +1,17 @@
+{
+  "version": "2026.12.03",
+  "modelUrl": "https://raw.githubusercontent.com/primafarm/ailens-models/main/ai_detector_mnv3s.tflite",
+  "sha256": "c7394c8f64bf6f837a65b4f5bc3700f83cdd875ddf8f8a71e8a058ea83e81641",
+  "sizeBytes": 1110992,
+  "card": {
+    "modelFile": "ai_detector_mnv3s.tflite",
+    "name": "MobileNetV3-Small AI-image detector",
+    "version": "2026.12.03",
+    "license": "Apache-2.0 (fine-tuned from Keras MobileNetV3Small ImageNet weights, Apache-2.0)",
+    "inputSize": 224,
+    "tAi": 0.865,
+    "tReal": 0.5,
+    "note": "Trained on MIT/Apache/CDLA-permissive datasets; see tools/ai-detector/MODEL_CARD.md"
+  },
+  "signature": "MEUCIFybbbUhAllFL0LDempMEbwZLY1+MTJBpduEphuFY22wAiEAoY3MyQoJxZlEN6oyEJF6puPtULQ1kaXLSi3IZQTTPk4="
+}
